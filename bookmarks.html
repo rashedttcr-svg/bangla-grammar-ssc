@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>সংরক্ষিত বুকমার্ক — বাংলা ব্যাকরণ এসএসসি প্রশ্নব্যাংক</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">অ</div>
+        <div class="brand-text">
+          <strong>বাংলা ব্যাকরণ প্রশ্নব্যাংক</strong>
+          <span>এসএসসি প্রস্তুতি • পাঠ্যবই ২০২৬</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a class="nav-link" href="index.html">সূচিপত্র (৪৩টি)</a>
+        <a class="nav-link" href="charts.html">চিত্র ও ছক</a>
+        <a class="nav-link" href="quiz.html">মক টেস্ট</a>
+        <a class="nav-link active" href="bookmarks.html">বুকমার্ক <span class="nav-badge js-bookmark-count">০</span></a>
+      </nav>
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="font-dec" title="ফন্ট ছোট করুন">অ-</button>
+        <button type="button" class="icon-btn" id="font-inc" title="ফন্ট বড় করুন">অ+</button>
+        <button type="button" class="icon-btn" id="theme-toggle" title="ডার্ক মোড">🌙</button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="মেনু">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="margin-top:26px;max-width:900px;">
+    <div class="chapter-hero">
+      <span class="pill pill-practice" style="margin-bottom:8px;">★ আপনার সংরক্ষিত প্রশ্নসমূহ</span>
+      <h1>বুকমার্ককৃত প্রশ্ন ও রিভিশন তালিকা</h1>
+      <p style="margin-bottom:0;">পরীক্ষার আগে দ্রুত ঝালিয়ে নেওয়ার জন্য কঠিন বা গুরুত্বপূর্ণ প্রশ্নগুলোতে ☆ বাটনে ক্লিক করে এখানে সংরক্ষণ করুন।</p>
+    </div>
+
+    <div id="bookmarks-container"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>তথ্যসূত্র ও কৃতজ্ঞতা: <a href="https://nctb.gov.bd/" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:underline;">জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি), বাংলাদেশ</a> — <em>বাংলা ভাষার ব্যাকরণ ও নির্মিতি (নবম-দশম শ্রেণি, ২০২৬)</em></span>
+        <span>অবাণিজ্যিক শিক্ষামূলক উদ্যোগ • <a href="index.html#references" style="color:var(--primary);text-decoration:underline;">তথ্যসূত্র ও স্বচ্ছতা</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/data/chapters-meta.js"></script>
+  <script src="assets/data/questions-part1.js"></script>
+  <script src="assets/data/questions-part2.js"></script>
+  <script src="assets/data/questions-part3.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const container = document.getElementById("bookmarks-container");
+      function render() {
+        const ids = APP.getBookmarks();
+        const qs = (window.QUESTIONS_DB || []).filter(q => ids.includes(q.id));
+        container.innerHTML = "";
+        if (!qs.length) {
+          container.innerHTML = `
+            <div class="empty-state">
+              <p style="font-size:1.1rem;margin:0 0 10px;">এখনো কোনো প্রশ্ন বুকমার্ক করা হয়নি।</p>
+              <p style="margin:0 0 16px;">যেকোনো অধ্যায়ে গিয়ে প্রশ্নের পাশে থাকা <strong>☆</strong> চিহ্নে ক্লিক করে এখানে যোগ করুন।</p>
+              <a class="btn btn-primary" href="index.html">অধ্যায়সমূহ দেখুন →</a>
+            </div>`;
+          return;
+        }
+        qs.forEach((q, idx) => {
+          const card = APP.renderQuestionCard(q, idx + 1, {
+            studyMode: true,
+            showChapterLink: true,
+            chapterLinkPrefix: "chapters/",
+            onBookmarkToggle: () => render()
+          });
+          container.appendChild(card);
+        });
+      }
+      render();
+    });
+  </script>
+</body>
+</html>

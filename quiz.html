@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>মক টেস্ট ও কুইজ — বাংলা ব্যাকরণ এসএসসি প্রশ্নব্যাংক</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">অ</div>
+        <div class="brand-text">
+          <strong>বাংলা ব্যাকরণ প্রশ্নব্যাংক</strong>
+          <span>এসএসসি প্রস্তুতি • পাঠ্যবই ২০২৬</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a class="nav-link" href="index.html">সূচিপত্র (৪৩টি)</a>
+        <a class="nav-link" href="charts.html">চিত্র ও ছক</a>
+        <a class="nav-link active" href="quiz.html">মক টেস্ট</a>
+        <a class="nav-link" href="bookmarks.html">বুকমার্ক <span class="nav-badge js-bookmark-count">০</span></a>
+      </nav>
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="font-dec" title="ফন্ট ছোট করুন">অ-</button>
+        <button type="button" class="icon-btn" id="font-inc" title="ফন্ট বড় করুন">অ+</button>
+        <button type="button" class="icon-btn" id="theme-toggle" title="ডার্ক মোড">🌙</button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="মেনু">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container quiz-shell">
+    <div id="quiz-setup" class="quiz-card">
+      <span class="pill pill-primary" style="margin-bottom:10px;">⏱️ এসএসসি মডেল টেস্ট</span>
+      <h1 style="margin:0 0 8px;font-family:var(--font-serif);color:var(--primary);">ডাইনামিক মক টেস্ট ও কুইজ</h1>
+      <p style="margin:0;color:var(--text-muted);">নিজের পছন্দমতো অধ্যায়, বিভাগ, প্রশ্নের উৎস ও সময় নির্বাচন করে পরীক্ষা শুরু করুন। শেষে প্রতিটি প্রশ্নের সঠিক উত্তর ও ব্যাখ্যাসহ সম্পূর্ণ বিশ্লেষণ দেখতে পাবেন।</p>
+
+      <div class="quiz-setup-grid">
+        <div class="form-group">
+          <label for="quiz-scope">অধ্যায় / বিভাগ নির্বাচন</label>
+          <select id="quiz-scope">
+            <option value="all">সম্পূর্ণ বই (সকল ৪৩টি পরিচ্ছেদ)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="quiz-source">প্রশ্নের উৎস</label>
+          <select id="quiz-source">
+            <option value="all">সকল প্রশ্ন (বোর্ড + পাঠ্যবই + অনুশীলন)</option>
+            <option value="board">শুধুমাত্র যাচাইকৃত বোর্ড প্রশ্ন</option>
+            <option value="book">শুধুমাত্র পাঠ্যবই ২০২৬ অনুশীলনী</option>
+            <option value="practice">শুধুমাত্র বোর্ড-মানের অনুশীলন</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="quiz-count">প্রশ্নের সংখ্যা</label>
+          <select id="quiz-count">
+            <option value="10">১০টি প্রশ্ন</option>
+            <option value="15">১৫টি প্রশ্ন</option>
+            <option value="20">২০টি প্রশ্ন</option>
+            <option value="30" selected>৩০টি প্রশ্ন (এসএসসি পূর্ণমান)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="quiz-timer">সময়সীমা</label>
+          <select id="quiz-timer">
+            <option value="0">সময়সীমা নেই</option>
+            <option value="10">১০ মিনিট</option>
+            <option value="15">১৫ মিনিট</option>
+            <option value="30" selected>৩০ মিনিট (বোর্ড সময়)</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary" id="quiz-start-btn" style="width:100%;justify-content:center;">পরীক্ষা শুরু করুন →</button>
+    </div>
+
+    <div id="quiz-play" style="display:none;">
+      <div class="quiz-card" style="padding:18px 22px;margin-bottom:20px;">
+        <div class="quiz-hud" style="margin:0;padding:0;border:none;">
+          <strong id="quiz-progress-hud" style="color:var(--primary);">উত্তর দিয়েছেন: ০ / ৩০টি</strong>
+          <span class="timer-pill" id="quiz-timer-hud">সময়: ৩০:০০</span>
+        </div>
+      </div>
+      <div id="quiz-questions"></div>
+      <div style="text-align:center;margin:26px 0;">
+        <button type="button" class="btn btn-accent" id="quiz-submit-btn">উত্তরপত্র জমা দিন ও ফলাফল দেখুন ✓</button>
+      </div>
+    </div>
+
+    <div id="quiz-result" style="display:none;">
+      <div class="quiz-card">
+        <div class="quiz-result-score">
+          <div class="score-circle" id="res-score">০/০</div>
+          <h2 id="res-grade" style="margin:0 0 6px;font-family:var(--font-serif);color:var(--primary);">ফলাফল</h2>
+          <p id="res-detail" style="margin:0;color:var(--text-muted);"></p>
+        </div>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:26px;">
+          <button type="button" class="btn btn-primary" id="quiz-restart-btn">নতুন কুইজ শুরু করুন</button>
+          <a class="btn btn-outline" href="index.html">সূচিপত্রে ফিরে যান</a>
+        </div>
+        <h3 style="font-family:var(--font-serif);color:var(--primary);margin:0 0 14px;">ব্যাখ্যাসহ উত্তরপত্র পর্যালোচনা</h3>
+        <div id="res-review"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>তথ্যসূত্র ও কৃতজ্ঞতা: <a href="https://nctb.gov.bd/" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:underline;">জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি), বাংলাদেশ</a> — <em>বাংলা ভাষার ব্যাকরণ ও নির্মিতি (নবম-দশম শ্রেণি, ২০২৬)</em></span>
+        <span>অবাণিজ্যিক শিক্ষামূলক উদ্যোগ • <a href="index.html#references" style="color:var(--primary);text-decoration:underline;">তথ্যসূত্র ও স্বচ্ছতা</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/data/chapters-meta.js"></script>
+  <script src="assets/data/questions-part1.js"></script>
+  <script src="assets/data/questions-part2.js"></script>
+  <script src="assets/data/questions-part3.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/quiz.js"></script>
+</body>
+</html>

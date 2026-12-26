@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>বাংলা ভাষার ব্যাকরণ ও নির্মিতি — এসএসসি প্রশ্নব্যাংক (২০২৬ সংস্করণ)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">অ</div>
+        <div class="brand-text">
+          <strong>বাংলা ব্যাকরণ প্রশ্নব্যাংক</strong>
+          <span>এসএসসি প্রস্তুতি • পাঠ্যবই ২০২৬</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a class="nav-link active" href="index.html">সূচিপত্র (৪৩টি)</a>
+        <a class="nav-link" href="charts.html">চিত্র ও ছক</a>
+        <a class="nav-link" href="quiz.html">মক টেস্ট</a>
+        <a class="nav-link" href="bookmarks.html">বুকমার্ক <span class="nav-badge js-bookmark-count">০</span></a>
+      </nav>
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="font-dec" title="ফন্ট ছোট করুন">অ-</button>
+        <button type="button" class="icon-btn" id="font-inc" title="ফন্ট বড় করুন">অ+</button>
+        <button type="button" class="icon-btn" id="theme-toggle" title="ডার্ক মোড">🌙</button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="মেনু">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-kicker">📘 এনসিটিবি ২০২৬ সংস্করণের সম্পূর্ণ ৪৩টি পরিচ্ছেদ</div>
+        <h1>এসএসসি বাংলা ব্যাকরণ <span>অধ্যায়ভিত্তিক প্রশ্ন ও ব্যাখ্যা</span></h1>
+        <p class="hero-lead">
+          নবম-দশম শ্রেণির <strong>বাংলা ভাষার ব্যাকরণ ও নির্মিতি (২০২৬)</strong> পাঠ্যবইয়ের প্রতিটি পরিচ্ছেদের জন্য আলাদা পেজ, যাচাইকৃত বোর্ড প্রশ্ন, পাঠ্যবইয়ের অনুশীলনী, সংক্ষিপ্ত ব্যাখ্যা এবং বাগ্‌যন্ত্র-স্বরধ্বনির প্রামাণিক চিত্রসহ আধুনিক অনুশীলন মঞ্চ।
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="chapters/chapter-01.html">পরিচ্ছেদ ১ থেকে শুরু করুন →</a>
+          <a class="btn btn-accent" href="quiz.html">⏱️ মক টেস্ট দিন</a>
+          <a class="btn btn-outline" href="charts.html">📊 চিত্র ও ছক দেখুন</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-chip"><strong id="stat-total-ch">৪৩</strong><span>আলাদা অধ্যায় পেজ</span></div>
+          <div class="stat-chip"><strong id="stat-total-q">২২৪+</strong><span>ব্যাখ্যাসহ প্রশ্ন</span></div>
+          <div class="stat-chip"><strong id="stat-book-q">১০১</strong><span>পাঠ্যবই ২০২৬ অনুশীলনী</span></div>
+          <div class="stat-chip"><strong id="stat-board-q">১৫</strong><span>যাচাইকৃত বোর্ড ২০২৪ প্রশ্ন</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="book-emblem-card">
+          <div class="book-emblem-frame">
+            <img src="assets/images/cover-mandala.png" alt="বাংলা ভাষার ব্যাকরণ ও নির্মিতি ২০২৬ প্রচ্ছদ নকশা">
+          </div>
+          <h3>বাংলা ভাষার ব্যাকরণ ও নির্মিতি</h3>
+          <p>নবম ও দশম শ্রেণি • এনসিটিবি ২০২৬ সংস্করণ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- Progress Ribbon -->
+    <div class="progress-strip">
+      <div class="progress-strip-info">
+        <div class="progress-strip-title">
+          <span>📈 আপনার অনুশীলন অগ্রগতি</span>
+          <span id="overall-progress-label">০%</span>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="overall-progress-fill"></div></div>
+      </div>
+      <div class="progress-metrics">
+        <span>সমাধান: <strong id="overall-answered">০</strong>টি</span>
+        <span>সঠিক: <strong id="overall-correct">০</strong>টি</span>
+        <span>পঠিত অধ্যায়: <strong id="overall-chapters">০/৪৩</strong></span>
+      </div>
+    </div>
+
+    <!-- Global Search & Filter -->
+    <section class="search-panel" aria-label="প্রশ্ন ও অধ্যায় অনুসন্ধান">
+      <div class="search-row">
+        <div class="search-input-wrap">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input type="search" id="global-search" class="search-input" placeholder="যেকোনো অধ্যায়, প্রশ্ন, শব্দ বা বোর্ড লিখুন (যেমন: কারক, সমাস, ঢাকা বোর্ড ২০২৪, পদ্ম)...">
+        </div>
+        <select id="global-source-filter" class="filter-select" aria-label="উৎস ফিল্টার">
+          <option value="all">সকল উৎস</option>
+          <option value="board">বোর্ড পরীক্ষা (যাচাইকৃত)</option>
+          <option value="book">পাঠ্যবই ২০২৬ অনুশীলনী</option>
+          <option value="practice">বোর্ড-মানের অনুশীলন</option>
+        </select>
+      </div>
+      <div id="search-results-box" class="search-results-box"></div>
+    </section>
+
+    <!-- Unit Tabs -->
+    <div class="unit-tabs" id="unit-tabs" role="tablist" aria-label="বিভাগ অনুযায়ী ফিল্টার"></div>
+
+    <!-- All 43 Chapters Grouped by 6 Units -->
+    <div id="units-container"></div>
+
+    <!-- Featured Textbook Diagrams -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2>📚 পাঠ্যবই থেকে সংগৃহীত প্রামাণিক চিত্র ও ছক</h2>
+        <a class="btn btn-outline btn-sm" href="charts.html">সবগুলো দেখুন →</a>
+      </div>
+      <div class="visual-grid">
+        <div class="visual-card">
+          <div class="visual-card-img">
+            <img src="assets/images/bagjontro-diagram.png" alt="বাগ্‌যন্ত্রের বিভিন্ন প্রত্যঙ্গ">
+          </div>
+          <div class="visual-card-body">
+            <div>
+              <h3>বাগ্‌যন্ত্রের বিভিন্ন প্রত্যঙ্গ</h3>
+              <p>ফুসফুস থেকে ওষ্ঠ পর্যন্ত ধ্বনি উৎপাদনের প্রতিটি প্রত্যঙ্গ (পাঠ্যবই ২০২৬, পৃষ্ঠা ৯)।</p>
+            </div>
+            <a class="btn btn-primary btn-sm" href="chapters/chapter-04.html">পরিচ্ছেদ ৪ খুলুন →</a>
+          </div>
+        </div>
+        <div class="visual-card">
+          <div class="visual-card-img">
+            <img src="assets/images/shorodhoni-chart.png" alt="স্বরধ্বনি উচ্চারণের ছক">
+          </div>
+          <div class="visual-card-body">
+            <div>
+              <h3>স্বরধ্বনি উচ্চারণের ছক</h3>
+              <p>জিভের উচ্চতা, সম্মুখ-পশ্চাৎ অবস্থান ও ঠোঁটের উন্মুক্তি অনুযায়ী ৭টি মৌলিক স্বরধ্বনি।</p>
+            </div>
+            <a class="btn btn-primary btn-sm" href="chapters/chapter-06.html">পরিচ্ছেদ ৬ খুলুন →</a>
+          </div>
+        </div>
+        <div class="visual-card">
+          <div class="visual-card-img">
+            <img src="assets/images/byonjondhoni-chart.png" alt="ব্যঞ্জনধ্বনি উচ্চারণে বাক্‌প্রত্যঙ্গের সক্রিয়তা">
+          </div>
+          <div class="visual-card-body">
+            <div>
+              <h3>ব্যঞ্জনধ্বনির সারণি</h3>
+              <p>প্রতিটি ব্যঞ্জনধ্বনির মুখ্য ও গৌণ বাক্‌প্রত্যঙ্গের তালিকা (পাঠ্যবই ২০২৬, পৃষ্ঠা ১৮)।</p>
+            </div>
+            <a class="btn btn-primary btn-sm" href="chapters/chapter-07.html">পরিচ্ছেদ ৭ খুলুন →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- References & NCTB Acknowledgement -->
+    <section class="concept-box" id="references" style="margin-top:28px;">
+      <div class="concept-header" style="cursor:default;">
+        <span>🙏 তথ্যসূত্র ও কৃতজ্ঞতা স্বীকার (NCTB)</span>
+      </div>
+      <div class="concept-body">
+        <p style="margin:0 0 10px;color:var(--text);font-size:0.95rem;">
+          এই ওয়েবসাইটের ব্যাকরণিক নিয়ম, পরিচ্ছেদ বিন্যাস, অনুশীলনীর প্রশ্ন ও প্রামাণিক চিত্রসমূহ প্রস্তুত করার ক্ষেত্রে আমরা
+          <a href="https://nctb.gov.bd/" target="_blank" rel="noopener noreferrer" style="color:var(--primary);font-weight:600;text-decoration:underline;">জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি), বাংলাদেশ</a>-এর প্রতি আন্তরিক কৃতজ্ঞতা প্রকাশ করছি।
+        </p>
+        <ul class="concept-list" style="margin-bottom:12px;color:var(--text-muted);font-size:0.92rem;">
+          <li><strong>মূল পাঠ্যবই:</strong> <em>বাংলা ভাষার ব্যাকরণ ও নির্মিতি</em> (নবম ও দশম শ্রেণি, ২০২৬ শিক্ষাবর্ষের সংস্করণ), প্রকাশক: জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি), বাংলাদেশ।</li>
+          <li><strong>ব্যবহৃত চিত্র ও ছক:</strong> বাগ্‌যন্ত্রের বিভিন্ন প্রত্যঙ্গ (পৃষ্ঠা ৯), স্বরধ্বনি উচ্চারণের ছক (পৃষ্ঠা ১৫), ব্যঞ্জনধ্বনি সারণি (পৃষ্ঠা ১৮) ও প্রচ্ছদের মণ্ডলা নকশা—সকল চিত্রের মূল কৃতিত্ব এনসিটিবি-র।</li>
+          <li><strong>বোর্ড পরীক্ষার প্রশ্ন ও উৎস লেবেল:</strong>
+            <span class="pill pill-board">বোর্ড ২০২৪</span> ট্যাগযুক্ত প্রশ্নগুলো যাচাইকৃত এসএসসি বোর্ড পরীক্ষার প্রশ্ন;
+            <span class="pill pill-book">পাঠ্যবই ২০২৬ • অনুশীলনী</span> প্রশ্নগুলো এনসিটিবি পাঠ্যবই থেকে সংগৃহীত; এবং
+            <span class="pill pill-practice">বোর্ড-মানের অনুশীলন</span> প্রশ্নগুলো ২০২৬ বইয়ের নিয়ম অনুসরণে প্রস্তুত।
+          </li>
+        </ul>
+        <p style="margin:0;color:var(--text-soft);font-size:0.86rem;">
+          <em>অস্বীকৃতি: এটি শিক্ষার্থীদের সহায়তায় নির্মিত একটি অবাণিজ্যিক ও শিক্ষামূলক উদ্যোগ। মূল পাঠ্যবই, অনুশীলনীর প্রশ্ন ও চিত্রসমূহের সর্বস্বত্ব জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি), বাংলাদেশের সংরক্ষিত।</em>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>বাংলা ভাষার ব্যাকরণ ও নির্মিতি</h4>
+          <p style="margin:0;">জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি) ২০২৬ সংস্করণের আলোকে নির্মিত এসএসসি অধ্যায়ভিত্তিক প্রশ্নব্যাংক, চিত্রভিত্তিক চার্ট ও ইন্টারঅ্যাক্টিভ মক টেস্ট পোর্টাল।</p>
+        </div>
+        <div>
+          <h4>দ্রুত লিংক</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">সকল পরিচ্ছেদ (১–৪৩)</a></li>
+            <li><a href="charts.html">চিত্র ও ব্যাকরণ ছক</a></li>
+            <li><a href="quiz.html">মক টেস্ট / কুইজ</a></li>
+            <li><a href="bookmarks.html">সংরক্ষিত বুকমার্ক</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>গুরুত্বপূর্ণ অধ্যায়</h4>
+          <ul class="footer-links">
+            <li><a href="chapters/chapter-04.html">পরিচ্ছেদ ৪: বাগ্‌যন্ত্র</a></li>
+            <li><a href="chapters/chapter-12.html">পরিচ্ছেদ ১২: সমাস</a></li>
+            <li><a href="chapters/chapter-13.html">পরিচ্ছেদ ১৩: সন্ধি</a></li>
+            <li><a href="chapters/chapter-35.html">পরিচ্ছেদ ৩৫: কারক</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>তথ্যসূত্র ও কৃতজ্ঞতা: <a href="https://nctb.gov.bd/" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:underline;">জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (এনসিটিবি), বাংলাদেশ</a> — <em>বাংলা ভাষার ব্যাকরণ ও নির্মিতি (২০২৬)</em></span>
+        <span>শিক্ষামূলক ও অবাণিজ্যিক উদ্যোগ • <a href="#references" style="color:var(--primary);text-decoration:underline;">তথ্যসূত্র বিস্তারিত</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/data/chapters-meta.js"></script>
+  <script src="assets/data/questions-part1.js"></script>
+  <script src="assets/data/questions-part2.js"></script>
+  <script src="assets/data/questions-part3.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/search.js"></script>
+</body>
+</html>
